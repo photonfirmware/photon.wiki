@@ -1,1 +1,1 @@
-# Photon Protocol
+Photon Firmware also provides a protocol for communication over RS-485. The protocol is defined as follows:
